@@ -11,7 +11,7 @@ RUN cd red-${RED_VERSION} && \
   echo 'Rebol[] do/args %red.r "-d -r --no-view %environment/console/CLI/console.red"' | ../rebol-core/rebol +q -s && \
   install console /usr/local/bin/red
 
-FROM ubuntu:26.04@sha256:d66b96fbe84a3d4d3eb0da069b5d76db366dac61b575bee2aef07e9c26e80700 as runner
+FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db AS runner
 
 RUN dpkg --add-architecture i386 && \
   apt-get update && \
