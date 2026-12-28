@@ -9,7 +9,7 @@ metatests: [
 		%test/input/
 		%test/output/
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "fail"
 			message: #(none)
 			tests: [#[
@@ -32,7 +32,7 @@ metatests: [
 		%test/input/
 		%test/output/
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "fail"
 			message: #(none)
 			tests: [#[
@@ -57,7 +57,7 @@ metatests: [
 		%test/input/
 		%test/output/
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "fail"
 			message: #(none)
 			tests: [#[
@@ -74,7 +74,7 @@ metatests: [
 		%test/input/
 		%test/output/
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "error"
 			message: {*** Access Error: cannot open: %hello-world4-test.red^/*** Where: read^/*** Near : code: load test-file remove find/last/only^/*** Stack: exercism-results-from }
 			tests: []
@@ -85,7 +85,7 @@ metatests: [
 		%test/input/
 		%test/output/
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "fail"
 			message: #(none)
 			tests: [#[
@@ -108,7 +108,7 @@ metatests: [
 		%test/input 	;-- trailing slashes omitted intentionally, as this is what's being tested
 		%test/output	;-- trailing slashes omitted intentionally, as this is what's being tested
 		#[
-			version: 3
+			features: #[tests: ["results_per_test" "task_ids"]]
 			status: "fail"
 			message: #(none)
 			tests: [#[

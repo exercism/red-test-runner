@@ -17,7 +17,7 @@ test-runner: context [
 
 
 	results-template: make map! [
-		version: 3
+		features: #[tests: ["results_per_test" "task_ids"]]
 		status: pass		; pass / fail / error
 		message: #(none)	; only when there is error
 		tests: []			; tests results, see 'test-template
